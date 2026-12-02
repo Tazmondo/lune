@@ -50,6 +50,7 @@ impl DomValueExt for DomType {
             OptionalCFrame => "OptionalCFrame",
             SecurityCapabilities => "SecurityCapabilities",
             NetAssetRef => "NetAssetRef",
+            AssetContentMap => "AssetContentMap",
             _ => return None,
         })
     }
